@@ -2,7 +2,7 @@
 
 A two-window physics sandbox in plain HTML, CSS and JavaScript. A ball bounces inside one browser window and travels into the neighbouring window when the two are placed side by side. No libraries, no frameworks.
 
-**Live site:** <paste your Vercel URL here>
+**Live site:** https://scriptwars-task-03-portaltab.vercel.app
 
 ## Setup
 
@@ -16,7 +16,9 @@ Run locally: open `index.html`, or run `npx serve .`. BroadcastChannel needs bot
 
 ## Screenshots
 
-<add screenshots or a short screen recording here: two windows side by side, ball mid-handoff, glowing edge>
+- [Watch handoff demo (MP4)](screenshots/demo-handoff.mp4)
+
+![Peer closed — portal edge reverted to solid wall](screenshots/wall-reverted.png)
 
 ## Files
 
