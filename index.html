@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PortalTab</title>
+  <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&family=Press+Start+2P&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="stage"></canvas>
+  <div id="frame"></div>
+
+  <div class="portal left" data-side="left"></div>
+  <div class="portal right" data-side="right"></div>
+  <div class="portal top" data-side="top"></div>
+  <div class="portal bottom" data-side="bottom"></div>
+
+  <aside class="hud">
+    <div class="hud-title"><span class="t1">PORTAL</span><span class="t2">TAB</span></div>
+    <div class="badge"><i id="hud-dot"></i><span>Window</span><b id="hud-id">-</b></div>
+    <div class="stats">
+      <div class="chip peers"><small>Peers</small><b id="hud-peers">0</b></div>
+      <div class="chip cross"><small>Crossings</small><b id="hud-cross">0</b></div>
+    </div>
+    <div class="row"><span id="hud-status" class="pill">Searching for peer…</span></div>
+    <div class="row"><span class="lbl">Ball</span><b id="hud-ball">-</b></div>
+    <div class="row"><span class="lbl">Speed</span><div class="meter"><i id="hud-speed"></i></div></div>
+    <button id="spawn" type="button">Reset / Spawn Ball</button>
+    <p class="hint">Grab the ball and flick it at a glowing edge. Open this URL in a second window and place it side by side with this one.</p>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
